@@ -1,0 +1,22 @@
+# AIDE databases
+*.db
+*.db.gz
+*.db.new.gz
+
+# Logs
+*.log
+*.log.txt
+detailed_logs.txt
+detailed_logs.txt.*
+
+# Temporary check outputs
+fim_result.txt
+mail.txt
+mail.*.txt
+result.*.txt
+
+# Editor / System metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
